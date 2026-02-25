@@ -1,0 +1,15 @@
+node_modules/
+.auth/
+.env
+
+# Build output
+dist/
+
+# Playwright artifacts
+playwright-report/
+test-results/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
